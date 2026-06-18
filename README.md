@@ -1,5 +1,8 @@
 # Real-time Live Dashboard ⚡
 
+![CI](https://github.com/yusizer/realtime-dashboard/actions/workflows/ci.yml/badge.svg)
+**Live demo:** https://realtime-dashboard-j3ny.onrender.com/
+
 A FastAPI dashboard that streams live metrics to every connected browser over
 **WebSockets** — numbers update in real time and a sparkline draws itself as
 data arrives. A REST snapshot endpoint is included for non-real-time consumers.
